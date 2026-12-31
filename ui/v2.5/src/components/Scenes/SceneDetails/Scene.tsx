@@ -728,10 +728,12 @@ const ScenePage: React.FC<IProps> = PatchComponent("ScenePage", (props) => {
                 withoutContext
               />
             </span>
-            <span className="scene-toolbar-group">
+            <span className="scene-toobar-group">
               <span>
                 <ExternalPlayerButton scene={scene} />
               </span>
+            </span>
+            <span className="scene-toolbar-group">
               <span>
                 <ViewCountButton
                   value={scene.play_count ?? 0}
