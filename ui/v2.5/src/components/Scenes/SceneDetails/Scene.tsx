@@ -729,9 +729,7 @@ const ScenePage: React.FC<IProps> = PatchComponent("ScenePage", (props) => {
               />
             </span>
             <span className="scene-toobar-group">
-              <span>
-                <ExternalPlayerButton scene={scene} />
-              </span>
+              <ExternalPlayerButton scene={scene} />
             </span>
             <span className="scene-toolbar-group">
               <span>
